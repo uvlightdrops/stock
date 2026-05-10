@@ -1,0 +1,36 @@
+test/*
+test_*
+*.swp
+*.swo
+*.pyc
+__pycache__/
+
+# data output
+out/
+# data input
+data_in/
+vals_*
+
+# misc
+docs/
+# old and dirs
+old/
+away/
+test/
+
+# hide
+creds.py
+_creds.py
+# logging
+utils.py
+log/
+infra_tools/
+# IDE stuff
+*.iml
+pythonProject/
+.idea/
+build/
+# python setup
+uv.lock
+*.egg-info
+

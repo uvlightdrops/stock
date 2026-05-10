@@ -1,0 +1,22 @@
+
+interval: '15m'
+period: '1d'
+
+SDs: 1
+SV: 1
+
+db_config: "db_config.yaml"
+
+ctrl_do:
+  - 00_fetch
+  - 10_save
+  - 20_load
+  - 30_save_mod
+
+  - 50_plot
+ctrl_skip:
+
+  - store
+
+
+
